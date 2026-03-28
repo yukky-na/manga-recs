@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【漫画紹介】　流行？そんなことより、俺の推しを見てくれ</title>
+    <meta name="description" content="管理者の独断と偏見で選び抜かれた、本当にお勧めしたい漫画紹介サイト。SF、異世界、王道バトルから青年向けまで、あなたの魂に刺さる一冊が見つかるはず。">
+    <meta name="keywords" content="漫画, マンガ, おすすめ, 紹介, 独断, 推し, キングダム, ワンピース">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">【漫画紹介】　流行？そんなことより、俺の推しを見てくれ</div>
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="mangaSearch" class="search-input" placeholder="作品名やキーワードで検索...">
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#mystery">ミステリー</a></li>
+                    <li><a href="#isekai">異世界</a></li>
+                    <li><a href="#battle">王道バトル</a></li>
+                    <li><a href="#nichijo">日常</a></li>
+                    <li><a href="#love">恋愛ラブコメ</a></li>
+                    <li><a href="#sports">スポーツ</a></li>
+                    <li><a href="#seinen">青年向け</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>「100人中1人に刺さればいい。<br>その1人が、あなたであることを願って。」</h1>
+            <p>世間のランキングや流行？そんなものは窓から投げ捨てました。<br>ここにあるのは、管理者の偏った性癖と独断によって選び抜かれた漫画だけ。<br>もし好みが合えば、私たちは前世で兄弟だったのかもしれません。</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- ミステリー -->
+        <section id="mystery" class="category-section">
+            <h2 class="category-title">ミステリー</h2>
+            <div class="manga-grid">
+                <a href="detail.html?manga=conan" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/conan.jpg" alt="名探偵コナン"> -->
+                            CONAN
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Mystery / Detective / Action</span>
+                            <h3 class="manga-title">名探偵コナン</h3>
+                            <p class="manga-desc">謎の組織によって子供の姿にされた高校生探偵・工藤新一。数々の難事件を解決しながら組織の行方を追う！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=oshi-no-ko" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/oshinoko.jpg" alt="【推しの子】"> -->
+                            OSHI NO KO
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Mystery / Entertainment</span>
+                            <h3 class="manga-title">【推しの子】</h3>
+                            <p class="manga-desc">禁断の秘密を抱えた「推し」のアイドル・星野アイの元に現れたのは…。運命を変える衝撃の芸能界ミステリー！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=death-note" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/deathnote.jpg" alt="DEATH NOTE"> -->
+                            DEATH NOTE
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Mystery / Suspense / Supernatural</span>
+                            <h3 class="manga-title">DEATH NOTE</h3>
+                            <p class="manga-desc">名前を書かれた人間は死ぬ死神のノートを手に入れた天才少年。宿敵・Lとの壮絶な頭脳戦に挑む！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=apothecary" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/kusuriya.jpg" alt="薬屋のひとりごと"> -->
+                            APOTHECARY
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Mystery / Historical</span>
+                            <h3 class="manga-title">薬屋のひとりごと</h3>
+                            <p class="manga-desc">後宮に売られた薬師の少女・猫猫。好奇心と知識を武器に、後宮に蔓延る謎を解き明かす！</p>
+                        </div>
+                    </article>
+                </a>
+            </div>
+        </section>
+
+        <!-- 異世界 -->
+        <section id="isekai" class="category-section">
+            <h2 class="category-title">異世界</h2>
+            <div class="manga-grid">
+                <a href="detail.html?manga=slime" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/slime.jpg" alt="転生したらスライムだった件"> -->
+                            SLIME
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Isekai / Fantasy / Action</span>
+                            <h3 class="manga-title">転生したらスライムだった件</h3>
+                            <p class="manga-desc">通り魔に刺され、スライムとして異世界に転生！？知恵とスキルを駆使して魔物の国を築き上げる、爽快転生エンターテインメント。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=frieren" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/frieren.jpg" alt="葬送のフリーレン"> -->
+                            FRIEREN
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Isekai / Fantasy</span>
+                            <h3 class="manga-title">葬送のフリーレン</h3>
+                            <p class="manga-desc">魔王を倒したその後の世界。人よりも長生きなエルフの魔法使いフリーレンが、かつての仲間たちの面影を辿りながら、「人を知る」旅に出る。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=parry" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/parry.jpg" alt="俺は全てを【パリィ】する"> -->
+                            PARRY
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Isekai / Fantasy / Action</span>
+                            <h3 class="manga-title">俺は全てを【パリィ】する</h3>
+                            <p class="manga-desc">冒険者を目指すも才能皆無と言われた男、ノール。10年以上磨き続けた最低ランクのスキル「パリィ」で、彼は無自覚に世界を救っていく！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=tbate" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/tbate.png" alt="最強の王様、二度目の人生は何をする"> -->
+                            TBATE
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Isekai / Fantasy / Action</span>
+                            <h3 class="manga-title">最強の王様、二度目の人生は何をする</h3>
+                            <p class="manga-desc">前世で王として君臨した男が、魔法が支配する異世界に赤ん坊として転生！かつての力を糧に新たな人生を切り拓く。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=plunderer" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/plunderer.jpg" alt="プランダラ"> -->
+                            PLUNDERER
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Isekai / Action / Fantasy</span>
+                            <h3 class="manga-title">プランダラ</h3>
+                            <p class="manga-desc">数字「カウント」がすべてを決める世界。母の遺言を胸に旅をする陽菜。伝説の撃墜王と出会い運命が動き出す！</p>
+                        </div>
+                    </article>
+                </a>
+            </div>
+        </section>
+
+        <!-- 王道バトル -->
+        <section id="battle" class="category-section">
+            <h2 class="category-title">王道バトル</h2>
+            <div class="manga-grid">
+                <a href="detail.html?manga=one-piece" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- 画像を入れる場合はここに <img> タグを追加します -->
+                            <!-- <img src="images/onepiece.jpg" alt="ONE PIECE"> -->
+                            ONE PIECE
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Adventure</span>
+                            <h3 class="manga-title">ONE PIECE</h3>
+                            <p class="manga-desc">海賊王を目指す少年ルフィが、個性豊かな仲間と共に「ひとつなぎの大秘宝」を求めて大海原を駆ける、世紀の冒険譚！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=black-clover" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/blackclover.jpg" alt="ブラッククローバー"> -->
+                            BLACK CLOVER
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Magic</span>
+                            <h3 class="manga-title">ブラッククローバー</h3>
+                            <p class="manga-desc">魔法がすべての世界で、魔力が一切ない少年アスタ。魔道士の頂点「魔法帝」を目指す、逆境からの超絶成長バトル！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=naruto" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/naruto.jpg" alt="NARUTO"> -->
+                            NARUTO
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Ninja / Action</span>
+                            <h3 class="manga-title">NARUTO -ナルト-</h3>
+                            <p class="manga-desc">落ちこぼれ忍者・うずまきナルトが、里一番の忍「火影」を目指す！忍びの絆と成長を描く、世界的人気作。 </p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=hero-aca" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/heroaca.jpg" alt="僕のヒーローアカデミア"> -->
+                            HERO ACA
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Hero / School</span>
+                            <h3 class="manga-title">僕のヒーローアカデミア</h3>
+                            <p class="manga-desc">総人口の約8割が何らかの超常能力「個性」を持つ世界。無個性の少年・デクが、最高のヒーローを目指して成長していく物語！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=solo-leveling" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/sololeveling.jpg" alt="俺だけレベルアップな件"> -->
+                            SOLO LEVELING
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Fantasy / Action</span>
+                            <h3 class="manga-title">俺だけレベルアップな件</h3>
+                            <p class="manga-desc">世界最弱のE級ハンター、水篠旬。死の淵で手に入れた「レベルアップ」の能力で、人類最強へと駆け上がる最強無双ストーリー！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=kagurabachi" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/kagurabachi.jpg" alt="カグラバチ"> -->
+                            KAGURABACHI
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Sword / Action</span>
+                            <h3 class="manga-title">カグラバチ</h3>
+                            <p class="manga-desc">刀匠を父に持つ少年・チヒロ。父を殺し、妖刀を奪った組織への復讐を誓い、彼は漆黒の妖刀を手に修羅の道を進む！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=chainsaw" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/chainsaw.jpg" alt="チェンソーマン"> -->
+                            CHAINSAW
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Action / Dark Fantasy</span>
+                            <h3 class="manga-title">チェンソーマン</h3>
+                            <p class="manga-desc">悪魔が蔓延る世界で、貧乏生活を送る少年デンジ。相棒の「チェンソーの悪魔」ポチタと共に、デビルハンターとして過酷な運命に身を投じる！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=jigokuraku" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/jigokuraku.jpg" alt="地獄楽"> -->
+                            JIGOKURAKU
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Action / Ninja</span>
+                            <h3 class="manga-title">地獄楽</h3>
+                            <p class="manga-desc">死罪人・画眉丸。無罪放免を勝ち取るため、伝説の「不老不死の仙薬」を求めて極楽浄土と噂される謎の島へと向かう！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=world-trigger" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/worldtrigger.jpg" alt="ワールドトリガー"> -->
+                            WORLD TRIGGER
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Sci-Fi / Action</span>
+                            <h3 class="manga-title">ワールドトリガー</h3>
+                            <p class="manga-desc">異世界からの侵略者「近界民（ネイバー）」に立ち向かう防衛組織「ボーダー」。未知の武器「トリガー」を手に、少年たちの緻密な戦略バトルが始まる！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=bleach" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/bleach.jpg" alt="BLEACH"> -->
+                            BLEACH
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Action / Supernatural</span>
+                            <h3 class="manga-title">BLEACH</h3>
+                            <p class="manga-desc">幽霊が見える高校生・黒崎一護。死神・朽木ルキアから力を譲り受けた彼は、悪霊「虚（ホロウ）」との戦いに身を投じる！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=seven-sins" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/nanatsu.jpg" alt="七つの大罪"> -->
+                            SEVEN SINS
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Fantasy / Adventure</span>
+                            <h3 class="manga-title">七つの大罪</h3>
+                            <p class="manga-desc">かつて最強最悪の騎士団と恐れられた「七つの大罪」。王国の危機を救うため、王女エリザベスと団長メリオダスが再集結を目指す旅に出る！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=kimetsu" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/kimetsu.jpg" alt="鬼滅の刃"> -->
+                            KIMETSU
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Action / Dark Fantasy</span>
+                            <h3 class="manga-title">鬼滅の刃</h3>
+                            <p class="manga-desc">家族を鬼に殺された少年・炭治郎。唯一生き残ったが鬼に変貌した妹・禰豆子を人間に戻すため、「鬼殺隊」の道へと進む！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=jujutsu" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/jujutsu.jpg" alt="呪術廻戦"> -->
+                            JUJUTSU
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Action / Supernatural</span>
+                            <h3 class="manga-title">呪術廻戦</h3>
+                            <p class="manga-desc">類稀な身体能力を持つ高校生・虎杖悠仁。呪いの王「両面宿儺」の指を喰らったことで、彼は呪いを巡る！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=toriko" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/toriko.jpg" alt="トリコ"> -->
+                            TORIKO
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Gourmet / Adventure</span>
+                            <h3 class="manga-title">トリコ</h3>
+                            <p class="manga-desc">未知の食材を求める「美食屋」トリコ。究極の献立「フルコース」を完成させるため、小松と共に大自然に挑む！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=titan" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/titan.jpg" alt="進撃の巨人"> -->
+                            TITAN
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Dark Fantasy / Action</span>
+                            <h3 class="manga-title">進撃の巨人</h3>
+                            <p class="manga-desc">巨人がすべてを支配する世界。絶望の壁に囲まれた人類が、自由を求めて巨人に抗う、衝撃のダークファンタジー！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=bungo" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/bungo.jpg" alt="文豪ストレイドッグス"> -->
+                            BUNGO
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Battle / Mystery / Supernatural</span>
+                            <h3 class="manga-title">文豪ストレイドッグス</h3>
+                            <p class="manga-desc">中島敦、太宰治、芥川龍之介…。実在の文豪の名を冠する者たちが、異能力を駆使して戦うアクションバトル！</p>
+                        </div>
+                    </article>
+                </a>
+            </div>
+        </section>
+
+        <!-- 日常 -->
+        <section id="nichijo" class="category-section">
+            <h2 class="category-title">日常</h2>
+            <div class="manga-grid">
+                <a href="detail.html?manga=kore-ga-ii" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/koregaii.jpg" alt="こういうのがいい"> -->
+                            KORE GA II
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Nichijo / Seinen / Romance</span>
+                            <h3 class="manga-title">こういうのがいい</h3>
+                            <p class="manga-desc">恋人でもない、ただの友達でもない。互いの目的が一致したとき、最高の「フリースタイルな関係」が始まる。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=babysitters" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/gakubaby.jpg" alt="学園ベビーシッターズ"> -->
+                            BABYSITTERS
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Nichijo / School / Kids</span>
+                            <h3 class="manga-title">学園ベビーシッターズ</h3>
+                            <p class="manga-desc">両親を亡くした竜一と虎太郎。学園内の「ベビーシッター部」で繰り広げられる、心温まる日常コメディ。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=masterful-cat" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/dekiruneko.jpg" alt="デキる猫は今日も憂鬱"> -->
+                            MASTERFUL CAT
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Nichijo / Comedy / Fantasy</span>
+                            <h3 class="manga-title">デキる猫は今日も憂鬱</h3>
+                            <p class="manga-desc">仕事はできるが生活能力ゼロのOL・幸来。彼女の代わりに家事全般を完璧にこなすのは、「デキる猫」の諭吉だった！</p>
+                        </div>
+                    </article>
+                </a>
+            </div>
+        </section>
+
+        <!-- 恋愛ラブコメ -->
+        <section id="love" class="category-section">
+            <h2 class="category-title">恋愛ラブコメ</h2>
+            <div class="manga-grid">
+                <a href="detail.html?manga=nana" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/nana.jpg" alt="NANA"> -->
+                            NANA
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Romance / Drama</span>
+                            <h3 class="manga-title">NANA</h3>
+                            <p class="manga-desc">同じ名前、対照的な性格。運命的に出会った二人の「ナナ」が、東京で繰り広げる夢と恋と現実の物語。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=quintuplets" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/gotoubun.jpg" alt="五等分の花嫁"> -->
+                            QUINTUPLETS
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Romance / Love Comedy</span>
+                            <h3 class="manga-title">五等分の花嫁</h3>
+                            <p class="manga-desc">貧乏な秀才高校生・上杉風太郎。好条件の家庭教師アルバイトの教え子は、なんと全員美少女の五つ子だった！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=blue-box" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/aonohako.jpg" alt="アオのハコ"> -->
+                            BLUE BOX
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Romance / Sports / Youth</span>
+                            <h3 class="manga-title">アオのハコ</h3>
+                            <p class="manga-desc">バドミントン部の猪股大喜と、バスケット部の先輩・鹿野千夏。青さが弾ける、部活×等身大ラブストーリー！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=takagi-san" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/takagi.jpg" alt="からかい上手の高木さん"> -->
+                            TAKAGI-SAN
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Romance / Love Comedy</span>
+                            <h3 class="manga-title">からかい上手の高木さん</h3>
+                            <p class="manga-desc">隣の席の高木さんに、何かとからかわれる西片。今日こそはからかい返そうと策を練るが…！？</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=komi-san" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/komisan.jpg" alt="古見さんは、コミュ症です。"> -->
+                            KOMI-SAN
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Romance / Love Comedy / School</span>
+                            <h3 class="manga-title">古見さんは、コミュ症です。</h3>
+                            <p class="manga-desc">万人が振り返る美少女・古見さんは、実は極度のコミュ症。只野くんと「友達100人」を目指すコメディ！</p>
+                        </div>
+                    </article>
+                </a>
+            </div>
+        </section>
+
+        <!-- スポーツ -->
+        <section id="sports" class="category-section">
+            <h2 class="category-title">スポーツ</h2>
+            <div class="manga-grid">
+                <a href="detail.html?manga=ace-of-diamond" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/diaace.jpg" alt="ダイヤのA"> -->
+                            ACE OF DIAMOND
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Sports / Baseball / Youth</span>
+                            <h3 class="manga-title">ダイヤのA</h3>
+                            <p class="manga-desc">中学最後の試合で暴投し、敗北した少年・沢村。強豪校・青道高校へと誘われ、エースの座を賭けた熱い戦いに身を投じる！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=blue-lock" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/bluelock.jpg" alt="ブルーロック"> -->
+                            BLUE LOCK
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Sports / Soccer / Survival</span>
+                            <h3 class="manga-title">ブルーロック</h3>
+                            <p class="manga-desc">日本をW杯優勝に導く「究極のエゴイスト」を育てるための施設、青い監獄（ブルーロック）。300人のFWたちが生き残りを賭けて戦う！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=mix" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/mix.jpg" alt="MIX"> -->
+                            MIX
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Sports / Baseball / Youth</span>
+                            <h3 class="manga-title">MIX</h3>
+                            <p class="manga-desc">『タッチ』から約30年後の明青学園を舞台に、血の繋がらない兄弟が甲子園を目指す、不朽の青春野球ストーリー。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=h2" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/h2.jpg" alt="H2"> -->
+                            H2
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Sports / Baseball / Youth</span>
+                            <h3 class="manga-title">H2</h3>
+                            <p class="manga-desc">親友でありライバルの国見比呂と橘英雄。二人の「ヒーロー」と、ひかりと春華。四人の想いが交錯する、伝説の野球漫画。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=grand-slam" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/grandslam.jpg" alt="グランドスラム"> -->
+                            GRAND SLAM
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Sports / Baseball / Youth</span>
+                            <h3 class="manga-title">グランドスラム</h3>
+                            <p class="manga-desc">孤独な「世界一の孤独打者」一心。彼が弱小高校野球部に入部したことで、甲子園を目指す熱き物語が動き出す！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=major" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/major.jpg" alt="MAJOR"> -->
+                            MAJOR
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Sports / Baseball / Youth</span>
+                            <h3 class="manga-title">MAJOR</h3>
+                            <p class="manga-desc">プロ野球選手の父に憧れる少年・本田吾郎。数々の困難や挫折を乗り越え、メジャーリーグの頂点を目指す壮大な野球人生！</p>
+                        </div>
+                    </article>
+                </a>
+                <!-- スポーツの作品をここに追加できます -->
+            </div>
+        </section>
+
+        <!-- 青年向け NEW -->
+        <section id="seinen" class="category-section">
+            <h2 class="category-title">青年向け</h2>
+            <div class="manga-grid">
+                <a href="detail.html?manga=kingdom" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/kingdom.jpg" alt="キングダム"> -->
+                            KINGDOM
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Seinen / Historical / War</span>
+                            <h3 class="manga-title">キングダム</h3>
+                            <p class="manga-desc">紀元前、春秋戦国時代の中国。天下の大将軍を目指す少年・信と、後の始皇帝となる若き王・政の運命を描く超大作！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=blue-period" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/blueperiod.jpg" alt="ブルーピリオド"> -->
+                            BLUE PERIOD
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Seinen / Art / Youth</span>
+                            <h3 class="manga-title">ブルーピリオド</h3>
+                            <p class="manga-desc">成績優秀、世渡り上手な高校生・矢口八虎。ある日、一枚の絵に心を奪われた彼は、過酷な美大受験の世界へと身を投じる！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=domekano" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/domekano.jpg" alt="ドメスティックな彼女"> -->
+                            DOMEKANO
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Seinen / Romance / Drama</span>
+                            <h3 class="manga-title">ドメスティックな彼女</h3>
+                            <p class="manga-desc">片想い中の教師・陽奈と、合コンで出会った少女・瑠衣。父の再婚相手が連れてきた二人の姉妹は、なんとその二人だった！</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=kanotomo" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/kanotomo.jpg" alt="彼女の友達"> -->
+                            KANOTOMO
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Seinen / Romance / Drama</span>
+                            <h3 class="manga-title">彼女の友達</h3>
+                            <p class="manga-desc">「彼女、最近浮気してるよ」——。親友の言葉から始まる、背徳的で危うい三角関係サスペンス。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=neverland" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/neverland.jpg" alt="約束のネバーランド"> -->
+                            NEVERLAND
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Seinen / Survival / Mystery</span>
+                            <h3 class="manga-title">約束のネバーランド</h3>
+                            <p class="manga-desc">小さな孤児院「グレイス＝フィールドハウス」で暮らす少年少女たち。平穏な日常の裏に隠された、あまりに過酷な真実とは…。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=abyss" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/abyss.jpg" alt="少年のアビス"> -->
+                            ABYSS
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Seinen / Drama / Suspense</span>
+                            <h3 class="manga-title">少年のアビス</h3>
+                            <p class="manga-desc">何もない町で、ただ生きるだけの少年。憧れのアイドルとの出会いが、彼の絶望と希望を加速させる。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=juujika" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/juujika.jpg" alt="十字架の六人"> -->
+                            JUUJIKA
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Seinen / Revenge / Suspense</span>
+                            <h3 class="manga-title">十字架の六人</h3>
+                            <p class="manga-desc">壮絶ないじめにより家族を失った少年・漆間俊。祖父の元で殺人術を学び、彼は5人の「怪物」への復讐を開始する。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=guilty" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/guilty.jpg" alt="ギルティサークル"> -->
+                            GUILTY
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Seinen / Suspense / Survival</span>
+                            <h3 class="manga-title">ギルティサークル</h3>
+                            <p class="manga-desc">憧れの大学生活。しかし、そこには「死」と「快楽」が交錯する恐ろしいサークルが潜んでいた…。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=chi" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/chi.jpg" alt="チ。-地球の運動について-"> -->
+                            CHI
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Seinen / Historical / Philosophy</span>
+                            <h3 class="manga-title">チ。-地球の運動について-</h3>
+                            <p class="manga-desc">15世紀、異端思想が火あぶりに処せられていた時代。地動論を証明するために、自らの知性と命を賭けた人間たちの壮大なドラマ。</p>
+                        </div>
+                    </article>
+                </a>
+                <a href="detail.html?manga=soma" style="text-decoration: none;">
+                    <article class="manga-card">
+                        <div class="manga-cover">
+                            <!-- <img src="images/soma.jpg" alt="食戟のソーマ"> -->
+                            SOMA
+                        </div>
+                        <div class="manga-info">
+                            <span class="manga-tag">Seinen / Cooking / School</span>
+                            <h3 class="manga-title">食戟のソーマ</h3>
+                            <p class="manga-desc">下町の定食屋の息子・幸平創真。超名門料理学校「遠月学園」を舞台に、料理で決闘する「食戟」に挑む！</p>
+                        </div>
+                    </article>
+                </a>
+                <!-- 青年向け作品をここに追加できます -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 MangaRecs. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mangaSearch').addEventListener('input', function(e) {
+            const query = e.target.value.toLowerCase();
+            const cards = document.querySelectorAll('.manga-grid a');
+            const sections = document.querySelectorAll('.category-section');
+
+            cards.forEach(cardContainer => {
+                const title = cardContainer.querySelector('.manga-title').innerText.toLowerCase();
+                const desc = cardContainer.querySelector('.manga-desc').innerText.toLowerCase();
+                const tag = cardContainer.querySelector('.manga-tag').innerText.toLowerCase();
+
+                if (title.includes(query) || desc.includes(query) || tag.includes(query)) {
+                    cardContainer.style.display = 'block';
+                } else {
+                    cardContainer.style.display = 'none';
+                }
+            });
+
+            // Hide sections with no visible cards
+            sections.forEach(section => {
+                const visibleCards = section.querySelectorAll('.manga-grid a[style="display: block;"], .manga-grid a:not([style])');
+                if (visibleCards.length === 0) {
+                    section.style.display = 'none';
+                } else {
+                    section.style.display = 'block';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

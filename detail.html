@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品詳細 - 【漫画紹介】</title>
+    <meta name="description" content="管理者が厳選した漫画の作品詳細。あらすじ、著者情報、魂に刺さるポイントを詳しく紹介しています。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        const mangaData = {
+            'tbate': {
+                title: '最強の王様、二度目の人生は何をする',
+                cover: 'TBATE',
+                tag: 'Isekai / Fantasy / Action',
+                desc: '前世で王として君臨した男が、魔法が支配する異世界に赤ん坊として転生！かつての力を糧に新たな人生を切り拓く。',
+                fullDesc: '比類なき武力で国を治めていた「グレイ王」。しかし、その力とは裏腹に、彼は孤独と空虚さを抱えていた。ある時、彼は未知の魔法世界へと転生を果たす。アーサー・レイウィンという名を与えられた彼は、前世の知恵と知識を武器に、誰よりも早く魔法と剣術の深淵へと迫っていく。失った温もりを守るため、そして新たな世界の脅威に立ち向かうため、最強の王様の二度目の人生が幕を開ける！',
+                author: 'TurtleMe / Fuyuki23',
+                image: 'images/saikyou.png',
+                url: 'https://piccoma.com/web/product/19682?etype=episode'
+            },
+            'plunderer': {
+                title: 'プランダラ',
+                cover: 'PLUNDERER',
+                tag: 'Isekai / Action / Fantasy',
+                desc: '数字「カウント」がすべて。母の遺言を胸に旅をする少女・陽菜と、仮面の剣士・リヒトーが織りなす英雄叙事詩！',
+                fullDesc: '数字「カウント」の多寡がすべてを決める世界、アルシア。人々は自らの体に刻まれた数字を増やすために懸命に生きているが、数字がゼロになった者は「アビス」へと引き込まれてしまう。母の最期の言葉を頼りに、伝説の撃墜王を探す少女・陽菜。彼女が出会ったのは、一見ただのエロい剣士だが、圧倒的な力を持つリヒトー・バッハだった。失われた「伝説」と世界の真実を巡る、壮大なヒロイックアクションファンタジー！',
+                author: '水無月 すう',
+                image: 'images/purandara.png',
+                url: 'https://mechacomic.jp/books/104810'
+            },
+            'hero-aca': {
+                title: '僕のヒーローアカデミア',
+                cover: 'HERO ACA',
+                tag: 'Battle / Hero / School',
+                desc: '総人口の約8割が何らか de 超常能力「個性」を持つ世界。無個性の少年・デクが、最高のヒーローを目指して成長していく物語！',
+                fullDesc: '「架空」は「現実」に。世界総人口の八割が何らかの特異体質「個性」を持つ超人社会。個性を悪用する「敵（ヴィラン）」を、圧倒的な力で取り締まる「ヒーロー」は皆の憧れの職業だった。生まれつき無個性だった少年・緑谷出久（デク）は、憧れのNo.1ヒーロー・オールマイトからその資質を見出され、個性を継承する。最高のヒーローを目指す、少年少女たちの友情と勝利の物語！',
+                author: '堀越 耕平',
+                image: 'images/hiroaka.png',
+                url: 'https://mechacomic.jp/books/96174'
+            },
+            'kanotomo': {
+                title: '彼女の友達',
+                cover: 'KANOTOMO',
+                tag: 'Seinen / Romance / Drama',
+                desc: '「彼女、最近浮気してるよ」——。親友の言葉から始まる、背徳的で危うい三角関係サスペンス。',
+                fullDesc: '主人公・古雅は、清楚な彼女・美波との順調な交際を楽しんでいた。しかしある日、美波の親友である香織から「美波が浮気をしている」と衝撃の告白を受ける。疑心暗鬼に陥る中、香織は相談に乗るふりをして古雅に急接近し…。信頼と裏切り、純愛と情欲。親友という近すぎる存在が引き起こす、心かき乱される極限のラブサスペンス。',
+                author: 'じゅん太',
+                image: 'images/kanotomo.png',
+                url: 'https://mechacomic.jp/books/151897'
+            },
+            'domekano': {
+                title: 'ドメスティックな彼女',
+                cover: 'DOMEKANO',
+                tag: 'Seinen / Romance / Drama',
+                desc: '片想い中の教師・陽奈と、合コンで出会った少女・瑠衣。父の再婚相手が連れてきた二人の姉妹は、なんとその二人だった！',
+                fullDesc: '小説家志望の高校生・藤井夏生は、教師の陽奈に叶わぬ恋をしていた。そんなある日、合コンで出会った謎の少女・瑠衣と初体験を済ませてしまう。数日後、父から「再婚する」と告げられた夏生の前に現れたのは、再婚相手とその連れ子の姉妹。それは、想い人の陽奈と、初めての相手である瑠衣だった。一つ屋根の下で繰り広げられる、あまりにも過酷で切ない禁断の三角関係。',
+                author: '流石 景',
+                image: 'images/domekano.png',
+                url: 'https://mechacomic.jp/books/95730'
+            },
+            'blue-period': {
+                title: 'ブルーピリオド',
+                cover: 'BLUE PERIOD',
+                tag: 'Seinen / Art / Youth',
+                desc: '成績優秀、世渡り上手な高校生・矢口八虎。ある日、一枚の絵に心を奪われた彼は、過酷な美大受験の世界へと身を投じる！',
+                fullDesc: '何でも器用にこなし、充実した毎日を送りつつも、どこか虚しさを感じていた高校生・矢口八虎。ある日、美術室で出会った一枚の絵に心を動かされ、彼は初めて「自分の言葉ではない何か」で自分を表現したいと願うようになる。目指すは日本最難関の東京藝術大学。美術の知識ゼロから始まる、情熱と苦悩に満ちた美大受験物語。自分を信じて筆を取る、すべての人に贈る青春ドラマ！',
+                author: '山口 つばさ',
+                image: 'images/bluepiriod.png',
+                url: 'https://mechacomic.jp/books/111001'
+            },
+            'blue-lock': {
+                title: 'ブルーロック',
+                cover: 'BLUE LOCK',
+                tag: 'Sports / Soccer / Survival',
+                desc: '日本をW杯優勝に導く「究極のエゴイスト」を育てるための施設、青い監獄（ブルーロック）。300人のFWたちが生き残りを賭けて戦う！',
+                fullDesc: '2018年W杯、日本代表はベスト16で敗退した。これを受けた日本フットボール連合は、W杯優勝のため、300人の高校生FWを招集し、一人の究極のエゴイストストライカーを誕生させるための施設「青い監獄（ブルーロック）」を設立する。脱落すれば一生日本代表に入る権利を失うという過酷な状況下で、主人公・潔世一は自らのエゴを覚醒させ、世界一への階段を駆け上がる！史上最もイカれたサッカー漫画。',
+                author: '金城 宗幸 / ノ村 優介',
+                image: 'images/bluerock.png',
+                url: 'https://mechacomic.jp/books/131592'
+            },
+            'naruto': {
+                title: 'NARUTO -ナルト-',
+                cover: 'NARUTO',
+                tag: 'Battle / Ninja / Action',
+                desc: '落ちこぼれ忍者・うずまきナルトが、里一番の忍「火影」を目指す！忍びの絆と成長を描く、世界的人気作。',
+                fullDesc: '木ノ葉隠れの里の落ちこぼれ忍者、うずまきナルト。体内に強大な力を持つ「九尾の妖狐」を封印されているがゆえに忌み嫌われていた彼は、いつか里一番の忍「火影」の名を継ぎ、里の全員に自分の存在を認めさせるという夢を抱く。数々の強敵との戦い、ライバル・サスケとの決別と再会、そして師や仲間との絆。一人の少年が過酷な運命を乗り越え、英雄へと成長していく壮大な物語！',
+                author: '岸本 斉史',
+                image: 'images/naruto.png',
+                url: 'https://mechacomic.jp/books/87786'
+            },
+            'ace-of-diamond': {
+                title: 'ダイヤのA',
+                cover: 'ACE OF DIAMOND',
+                tag: 'Sports / Baseball / Youth',
+                desc: '中学最後の試合で暴投し、敗北した少年・沢村。強豪校・青道高校へと誘われ、エースの座を賭けた熱い戦いに身を投じる！',
+                fullDesc: '自分の力を試すため、そして甲子園の頂点を目指すため、長野の田舎から野球の名門・青道高校へと進学した沢村栄純。そこには、圧倒的な実力を持つライバル・降谷暁をはじめ、個性豊かで志の高い仲間たちがいた。天才捕手・御幸一也との出会い、厳しい練習、そして強豪校同士の熾烈な争いを通して、一人の投手が「真のエース」へと成長していく姿をリアルかつ熱く描く、高校野球漫画の金字塔！',
+                author: '寺嶋 裕二',
+                image: 'images/daiyaA.png',
+                url: 'https://mechacomic.jp/books/57008'
+            },
+            'solo-leveling': {
+                title: '俺だけレベルアップな件',
+                cover: 'SOLO LEVELING',
+                tag: 'Battle / Fantasy / Action',
+                desc: '世界最弱のE級ハンター、水篠旬。死の淵で手に入れた「レベルアップ」の能力で、人類最強へと駆け上がる最強無双ストーリー！',
+                fullDesc: '異次元と現世を繋ぐ「ゲート」が現れてから十数年。超人的な能力を持つ「ハンター」たちがゲート内のモンスターと戦う世界。E級ハンターの水篠旬は、母親の病院代を稼ぐため命懸けで戦っていたが、ある日高難度ダンジョンの罠にかかり死を覚悟する。しかし、死の直前に現れた謎のウィンドウを受け入れたことで、彼だけが「レベルアップ」できる特別な能力を手にする。最弱から最強へ、孤独な戦いの幕が上がる！',
+                author: 'Chugong / DUBU(REDICE STUDIO)',
+                image: 'images/sololevel.png',
+                url: 'https://mechacomic.jp/books/188735'
+            },
+            'neverland': {
+                title: '約束のネバーランド',
+                cover: 'NEVERLAND',
+                tag: 'Seinen / Survival / Mystery',
+                desc: '小さな孤児院「グレイス＝フィールドハウス」で暮らす少年少女たち。平穏な日常の裏に隠された、あまりに過酷な真実とは…。',
+                fullDesc: '母と慕う彼女は親ではない。共に暮らす彼らは兄弟ではない。エマ・ノーマン・レイの三人は、小さな孤児院で幸せな毎日を送っていた。しかし、ある日彼らは,自分たちが「食用」として育てられているという衝撃の真実に直面する。檻の外に待つのは死か、それとも希望か。仲間たちと共に、運命に立ち向かう脱獄サスペンス！',
+                author: '白井 カイウ / 出水 ぽすか',
+                image: 'images/neverland.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/106316' // めちゃコミのURL
+            },
+            'abyss': {
+                title: '少年のアビス',
+                cover: 'ABYSS',
+                tag: 'Seinen / Drama / Suspense',
+                desc: '何もない町で、ただ生きるだけの少年。憧れのアイドルとの出会いが、彼の絶望と希望を加速させる。',
+                fullDesc: '何もない町、変わらない日常。高校生の黒瀬令児は、家族という「鎖」に縛られ、その閉鎖的な世界でただ生きるだけの日々を送っていた。しかし、憧れのアイドル・青江ナギとの出会いが、彼を「心中」という甘美で凄惨な終焉へと誘っていく。愛、依存、そして絶望。累計発行部数100万部を突破した、衝撃の「心中」サスペンス。',
+                author: '峰浪 りょう',
+                image: 'images/abyss.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/136709' // めちゃコミのURL
+            },
+            'juujika': {
+                title: '十字架の六人',
+                cover: 'JUUJIKA',
+                tag: 'Seinen / Revenge / Suspense',
+                desc: '壮絶ないじめにより家族を失った少年・漆間俊。祖父の元で殺人術を学び、彼は5人の「怪物」への復讐を開始する。',
+                fullDesc: '小学6年生の漆間俊は、5人の「化け物」による壮絶ないじめに遭っていた。地獄のような日々の末、彼は両親と弟までも惨殺される。すべてを失った俊は、かつて秘密部隊に所属していた祖父から「殺人の技術」を叩き込まれる。4年後、復讐の鬼と化した彼は、かつての仇敵たちの前に再び姿を現す。予測不能の復讐サスペンス、開幕。',
+                author: '中武 士竜',
+                image: 'images/juujika.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/144673' // めちゃコミのURL
+            },
+            'guilty': {
+                title: 'ギルティサークル',
+                cover: 'GUILTY',
+                tag: 'Seinen / Suspense / Survival',
+                desc: '憧れの大学生活。しかし、そこには「死」と「快楽」が交錯する恐ろしいサークルが潜んでいた…。',
+                fullDesc: '大学入学を機に、理想のキャンパスライフを夢見ていた主人公。しかし、ひょんなことから足を踏み入れたインカレサークルは、美男美女が揃う華やかな表の顔とは裏腹に、極限の背徳と暴力が支配する「怪物」たちの集まりだった。一度逃げ出せば死。絶望のサークルで繰り広げられる、予測不能のサバイバル・サスペンス。',
+                author: '山本 隆一郎',
+                image: 'images/guilty.png', // 画像がある場合はここを調整
+                url: 'https://piccoma.com/web/product/73217' // めちゃコミのURL
+            },
+            'chi': {
+                title: 'チ。-地球の運動について-',
+                cover: 'CHI',
+                tag: 'Seinen / Historical / Philosophy',
+                desc: '15世紀、異端思想が火あぶりに処せられていた時代。地動論を証明するために、自らの知性と命を賭けた人間たちの壮大なドラマ。',
+                fullDesc: '15世紀のヨーロッパ。そこは、この世の真理が神によって定められていた時代。天動説こそが絶対の正義であり、それに背く「地動説」は異端として火あぶりを意味した。しかし、合理的に空を観察し、真理を追い求めた人々は、その「知」を次代へと繋いでいくために命を燃やす。感動、熱狂、そして震えるほどの衝撃。マンガ大賞2021第2位、第26回手塚治虫文化賞マンガ大賞受賞作。',
+                author: '魚豊',
+                image: 'images/chi.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/148417' // めちゃコミのURL
+            },
+            'soma': {
+                title: '食戟のソーマ',
+                cover: 'SOMA',
+                tag: 'Seinen / Cooking / School',
+                desc: '下町の定食屋の息子・幸平創真。超名門料理学校「遠月学園」を舞台に、料理で決闘する「食戟」に挑む！',
+                fullDesc: '実家の定食屋「ゆきひら」で父を越える料理人を目指していた幸平創真。父の勧めで、卒業率10％以下の超エリート料理学校「遠月学園」に編入することに。そこでは料理の腕で白黒付ける決闘「食戟（しょくげき）」が繰り広げられていた。独自の感性と確かな技術で、創真は料理界の頂点を目指して突き進む。見たこともない独創的な料理と、五感を刺激する極上の美食バトル！',
+                author: '附田 祐斗 / 佐伯 俊',
+                image: 'images/souma.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/98375' // めちゃコミのURL
+            },
+            'slime': {
+                title: '転生したらスライムだった件',
+                cover: 'SLIME',
+                tag: 'Isekai / Fantasy / Action',
+                desc: '通り魔に刺され、スライムとして異世界に転生！？知恵とスキルを駆使して魔物の国を築き上げる、爽快転生エンターテインメント。',
+                fullDesc: '平凡なサラリーマン、三上悟は通り魔に刺され、異世界の洞窟でスライムとして転生した。獲得したスキル「大賢者」と「捕食者」を駆使し、暴風竜ヴェルドラと出会ったことで彼の運命は大きく動き出す。多種多様な魔物たちが共存する国「テンペスト」を建国し、数々の困難を乗り越えながら世界の理に迫っていく。最強のスライムが成し遂げる、壮大な異世界建国譚！',
+                author: '伏瀬 / 川上泰樹',
+                image: 'images/tensura.png',
+                url: 'https://mechacomic.jp/books/94848'
+            },
+            'frieren': {
+                title: '葬送のフリーレン',
+                cover: 'FRIEREN',
+                tag: 'Isekai / Fantasy',
+                desc: '魔王を倒したその後の世界。人よりも長生きなエルフの魔法使いフリーレンが、かつての仲間たちの面影を辿りながら、「人を知る」旅に出る。',
+                fullDesc: '魔王を倒した勇者一行のその後。魔法使いのフリーレンは、共に冒険した仲間の死をきっかけに、自分が彼らのことを何も知らなかったことに気づく。長すぎる寿命を持つ彼女にとって、人間の寿命は瞬きほどの時間。かつての仲間たちの足跡を辿り、新たな仲間たちと共に巡る旅路の果てに、彼女が見つけるものとは。第14回マンガ大賞受賞作。',
+                author: '山田 鐘人 / アベ ツカサ',
+                image: 'images/sousou.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/136006' // めちゃコミのURL
+            },
+            'parry': {
+                title: '俺は全てを【パリィ】する',
+                cover: 'PARRY',
+                tag: 'Isekai / Fantasy / Action',
+                desc: '冒険者を目指すも才能皆無と言われた男、ノール。10年以上磨き続けた最低ランクのスキル「パリィ」で、彼は無自覚に世界を救っていく！',
+                fullDesc: '才能がないなら、努力するしかない。12歳で冒険者を志したノールだったが、すべての養成所で「才能なし」の烙印を押されてしまう。唯一習得できたのは、最低ランクの防御スキル「パリィ」のみ。しかし、彼は都の外れで10年以上もそのスキルを磨き続けた。ついには、飛んでくる矢も、巨大な魔物の爪も、果てはドラゴンの息吹さえも弾き飛ばす領域に到達する。自らの強さに無自覚な男が、勘違いと紙一重で無双する爽快ファンタジー！',
+                author: '鍋敷 / 堀部健太',
+                image: 'images/parii.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/148405' // めちゃコミのURL
+            },
+            'nana': {
+                title: 'NANA',
+                cover: 'NANA',
+                tag: 'Romance / Drama',
+                desc: '同じ名前、対照的な性格。運命的に出会った二人の「ナナ」が、東京で繰り広げる夢と恋と現実の物語。',
+                fullDesc: '幸せな結婚を夢見る小松奈々と、パンクバンドのボーカルとして成功を夢見る大崎ナナ。全く正反対の二人が大雪の夜の新幹線で出会い、やがて東京での共同生活を始める。恋、友情、夢、そして残酷な現実。二人の「ナナ」と彼女たちを取り巻く人々が織りなす、切なくも鮮烈な青春群像劇。',
+                author: '矢沢 あい',
+                image: 'images/nana.png',
+                url: 'https://mechacomic.jp/books/85463'
+            },
+            'quintuplets': {
+                title: '五等分の花嫁',
+                cover: 'QUINTUPLETS',
+                tag: 'Romance / Love Comedy',
+                desc: '貧乏な秀才高校生・上杉風太郎。好条件の家庭教師アルバイトの教え子は、なんと全員美少女の五つ子だった！',
+                fullDesc: '貧乏生活を送る高校生、上杉風太郎のもとに舞い込んだ好条件の家庭教師アルバイト。しかし教え子はクラスメイトの五つ子だった！全員美少女、だけど「落第寸前」「勉強嫌い」の問題児。最初の課題は、姉妹の信頼を勝ち取ること。将来の親愛なる花嫁は、この五つ子の中にいる──。かわいさ500％の五人五色ラブコメ、開幕！',
+                author: '春場 ねぎ',
+                image: 'images/5toubun.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/107775' // めちゃコミのURL
+            },
+            'blue-box': {
+                title: 'アオのハコ',
+                cover: 'BLUE BOX',
+                tag: 'Romance / Sports / Youth',
+                desc: 'バドミントン部の猪股大喜と、バスケット部の先輩・鹿野千夏。青さが弾ける、部活×等身大ラブストーリー！',
+                fullDesc: '中高一貫のスポーツ強豪校、栄明高校。バドミントン部に所属する猪股大喜は、朝練の体育館で、女子バスケットボール部の先輩、鹿野千夏に恋をする。ある事情から同居することになった二人. 誰よりも早く、誰よりも熱く、自分の想いに、そして部活に真っ直ぐに向き合う彼らの姿を描く、清涼感あふれる青春ラブストーリー。',
+                author: '三浦 糀',
+                image: 'images/aonohako.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/145887' // めちゃコミのURL
+            },
+            'takagi-san': {
+                title: 'からかい上手の高木さん',
+                cover: 'TAKAGI-SAN',
+                tag: 'Romance / Love Comedy',
+                desc: '隣の席の高木さんに、何かとからかわれる西片。今日こそは高木さんをからかい返そうと策を練るが…！？',
+                fullDesc: '中学校の隣の席。そこには、いつも僕をからかってくる高園高木さんがいる。負けじとからかい返そうと奮闘する西片だが、いつも彼女に見透かされ、逆に真っ赤にさせられてしまう。照れたら負けの「からかい」バトル！二人の絶妙な距離感と、思わずニヤけてしまうやり取りが心地よい、青春“からかい”コメディ。',
+                author: '山本 崇一朗',
+                image: 'images/takagisan.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/100486' // めちゃコミのURL
+            },
+            'komi-san': {
+                title: '古見さんは、コミュ症です。',
+                cover: 'KOMI-SAN',
+                tag: 'Romance / Love Comedy / School',
+                desc: '万人が振り返る美少女・古見さんは、実極度のコミュ症。只野くんと「友達100人」を目指す、心温まる日常コメディ！',
+                fullDesc: '万人が振り返る美少女、古見硝子さん。そんな彼女、実は極度のコミュ症（コミュニケーションが苦手な症状）だった！高校入学初日、偶然その秘密を知ってしまった普通の少年・只野くん。彼は、古見さんの「友達を100人作る」という夢を叶えるための、最初の一人になることを決意する。個性的すぎるキャラクターたちが繰り広げる、ニヤニヤが止まらない中毒必至の学園ストーリー。',
+                author: 'オダ トモヒト',
+                image: 'images/komisan.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/103986' // めちゃコミのURL
+            },
+            'black-clover': {
+                title: 'ブラッククローバー',
+                cover: 'BLACK CLOVER',
+                tag: 'Battle / Magic',
+                desc: '魔法がすべての世界で、魔力が一切ない少年アスタ。魔道士の頂点「魔法帝」を目指す、逆境からの超絶成長バトル！',
+                fullDesc: '魔法こそがすべて。人々が魔法を操るクローバー王国で、唯一魔力を持たずに生まれた少年アスタ。彼は自らの限界を証明するため、そして親友でありライバルのユノと交わした約束を果たすため、魔道士の頂点「魔法帝」を目指す。絶望的な状況でも決して諦めない「不屈の心」と、魔を切り裂く黒い剣。アツすぎるバトルと仲間との絆に魂が震える王道ファンタジー！',
+                author: '田畠 裕基',
+                image: 'images/blackclover.png',
+                url: 'https://mechacomic.jp/books/96566'
+            },
+            'kingdom': {
+                title: 'キングダム',
+                cover: 'KINGDOM',
+                tag: 'Seinen / Historical / War',
+                desc: '紀元前、春秋戦国時代の中国。天下の大将軍を目指す少年・信と、後の始皇帝となる若き王・政の運命を描く超大作！',
+                fullDesc: '時は紀元前。戦乱が続く中国で、戦争孤児として育った少年・信は、亡き友との約束を果たすため、そして「天下の大将軍」になるため、戦場へと身を投じる。そこで出会った若き王・嬴政（後の始皇帝）と共に、中華統一という誰も成し遂げたことのない壮大な夢へと突き進んでいく。圧倒的なスケール感、熱すぎる人間ドラマ、そして緻密な戦術が織りなす究極の戦国大河ロマン。',
+                author: '原 泰久',
+                image: 'images/KINGDOM.png', // 画像ファイルを images フォルダに置くことで表示されます
+                url: 'https://mechacomic.jp/books/85773'
+            },
+            'one-piece': {
+                title: 'ONE PIECE',
+                cover: 'ONE PIECE',
+                tag: 'Battle / Adventure',
+                desc: '海賊王を目指す少年ルフィが、個性豊かな仲間と共に「ひとつなぎの大秘宝」を求めて大海原を駆ける、世紀の冒険譚！',
+                fullDesc: '伝説の海賊王ゴールド・ロジャー。彼が残した「ひとつなぎの大秘宝（ワンピース）」を求め、世界は大海賊時代を迎える。ゴムゴムの実を食べた少年モンキー・D・ルフィは、シャンクスから託された麦わら帽子を胸に、信頼できる仲間と共にグランドラインを目指す。自由、夢、と揺るぎない信念。世界中の読者を熱狂させる、最高の王道バトル＆アドベンチャー。',
+                author: '尾田 栄一郎',
+                image: 'images/ONEPIECE.png', // ここに画像パス（例: 'images/onepiece_detail.jpg'）を指定すると画像が表示されます
+                url: 'https://mechacomic.jp/books/85465'
+            },
+            'kagurabachi': {
+                title: 'カグラバチ',
+                cover: 'KAGURABACHI',
+                tag: 'Battle / Sword / Action',
+                desc: '刀匠を父に持つ少年・チヒロ。父を殺し、妖刀を奪った組織への復讐を誓い、彼は漆黒の妖刀を手に修羅の道を進む！',
+                fullDesc: '高名な刀匠・六平国重を父に持つ少年、チヒロ。平和な日々は、妖刀を狙う謎の組織「毘灼（ひしゃく）」の襲撃によって打ち砕かれた。父を殺され、六本の妖刀を奪われたチヒロは、父の遺した最後の一本、漆黒の妖刀「淵（えん）」を手に、血塗られた復讐の旅へと足を踏み入れる。息を呑むほどの鮮烈な剣劇アクション、開幕。',
+                author: '外薗 健',
+                image: 'images/kagurabachi.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/187978' // めちゃコミのURL
+            },
+            'chainsaw': {
+                title: 'チェンソーマン',
+                cover: 'CHAINSAW',
+                tag: 'Battle / Action / Dark Fantasy',
+                desc: '悪魔が蔓延る世界で、貧乏生活を送る少年デンジ。相棒の「チェンソーの悪魔」ポチタと共に、デビルハンターとして過酷な運命に身を投じる！',
+                fullDesc: '騙されて多額の借金を背負い、貧乏な生活を送る少年デンジ。相棒である「チェンソーの悪魔」ポチタと共に、デビルハンターとして何とか食いつないでいた。しかしある日、残虐な裏切りに遭い命を落としてしまう。薄れる意識の中、デンジはポチタと契約し、悪魔の心臓を持つ「チェンソーマン」として蘇る。血飛沫舞う、新時代のダークヒーローアクション！',
+                author: '藤本 タツキ',
+                image: 'images/tye-n.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/123608' // めちゃコミのURL
+            },
+            'jigokuraku': {
+                title: '地獄楽',
+                cover: 'JIGOKURAKU',
+                tag: 'Battle / Action / Ninja',
+                desc: '死罪人・画眉丸。無罪放免を勝ち取るため、伝説の「不老不死の仙薬」を求めて極楽浄土と噂される謎の島へと向かう！',
+                fullDesc: '時は江戸時代末期。最強の忍として畏れられた画眉丸は、死罪人として囚われていた。執行を待つ彼に、打ち首執行人・山田浅ェ門佐切は、極楽浄土と噂される島から「不老不死の仙薬」を持ち帰れば、すべての罪を赦すと告げる。上陸した島で待ち受けていたのは、異形の怪物たち、そして仙薬を狙う他の死罪人たちだった。生死を賭けた極上の忍法浪漫活劇。',
+                author: '賀来 ゆうじ',
+                image: 'images/jigokuraku.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/117367' // めちゃコミのURL
+            },
+            'world-trigger': {
+                title: 'ワールドトリガー',
+                cover: 'WORLD TRIGGER',
+                tag: 'Battle / Sci-Fi / Action',
+                desc: '異世界からの侵略者「近界民（ネイバー）」に立ち向かう防衛組織「ボーダー」。未知の武器「トリガー」を手に、少年たちの緻密な戦略バトルが始まる！',
+                fullDesc: '三門市に突如として異世界への門（ゲート）が開いた。そこから現れた侵略者「近界民（ネイバー）」に対し、防衛組織「ボーダー」は未知のテクノロジー「トリガー」で対抗する。それから4年後、ボーダーの研修生・三雲修の前に、自らをネイバーと名乗る謎の転校生・空閑遊真が現れる。SFアクションの枠を超えた、圧倒的に緻密なチーム戦略バトル。',
+                author: '葦原 大介',
+                image: 'images/warutori.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/99249' // めちゃコミのURL
+            },
+            'bleach': {
+                title: 'BLEACH',
+                cover: 'BLEACH',
+                tag: 'Battle / Action / Supernatural',
+                desc: '幽霊が見える高校生・黒崎一護。死神・朽木ルキアから力を譲り受けた彼は、悪霊「虚（ホロウ）」との戦いに身を投じる！',
+                fullDesc: '幽霊が見える以外は普通の高校生、黒崎一護。ある日、死神を名乗る少女・朽木ルキアから死神の力を譲り受けたことで、彼の運命は激変する。家族を、仲間を、そして世界を悪霊「虚（ホロウ）」から守るため、一護は巨大な斬魄刀を手に戦場へと赴く。洗練されたビジュアル、心に刻まれる名台詞、そして圧倒的な熱量のバトルアクション。全世界累計1億3000万部突破の金字塔！',
+                author: '久保 帯人',
+                image: 'images/bleach.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/100445' // めちゃコミのURL
+            },
+            'seven-sins': {
+                title: '七つの大罪',
+                cover: 'SEVEN SINS',
+                tag: 'Battle / Fantasy / Adventure',
+                desc: 'かつて最強最悪の騎士団と恐れられた「七つの大罪」。王国の危機を救うため、王女エリザベスと団長メリオダスが再集結を目指す旅に出る！',
+                fullDesc: '罪を背負った七人の騎士団「七つの大罪」。王国転覆を企てたとされ、散り散りになった彼ら。しかし、聖騎士たちの暴走により危機に陥ったブリタニアの平和を取り戻すため、王女エリザベスは伝説の騎士団を探す旅に出る。そこで出会ったのは、少年の姿をした団長・メリオダスだった。世界を塗り替える圧倒的ファンタジー！',
+                author: '鈴木 央',
+                image: 'images/taizai.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/105027' // めちゃコミのURL
+            },
+            'kimetsu': {
+                title: '鬼滅の刃',
+                cover: 'KIMETSU',
+                tag: 'Battle / Action / Dark Fantasy',
+                desc: '家族を鬼に殺された少年・炭治郎。唯一生き残ったが鬼に変貌した妹・禰豆子を人間に戻すため、「鬼殺隊」の道へと進む！',
+                fullDesc: '時は大正、日本。炭を売る心優しき少年・炭治郎の日常は、家族を鬼に惨殺されたことで一変する。唯一生き残った妹の禰豆子も鬼に変貌してしまった。妹を人間に戻し、家族を殺した鬼を討つため、炭治郎は「鬼殺隊」へと入隊する。人と鬼が織りなす哀しき兄妹の物語、血風剣戟冒険譚、開幕。',
+                author: '吾峠 呼世晴',
+                image: 'images/kimetsu.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/128383' // めちゃコミのURL
+            },
+            'jujutsu': {
+                title: '呪術廻戦',
+                cover: 'JUJUTSU',
+                tag: 'Battle / Action / Supernatural',
+                desc: '類稀な身体能力を持つ高校生・虎杖悠仁。呪いの王「両面宿儺」の指を喰らったことで、彼は呪いを巡る壮絶な戦いの世界へと足を踏み入れる！',
+                fullDesc: '驚異的な身体能力を持つ高校生、虎杖悠仁。ある日、学校に眠る「呪物」の封印が解かれ、化物が現れてしまう。取り残された先輩を救うため、虎杖は特級呪物「両面宿儺の指」を喰らい、自らの魂に呪いを宿した。呪術師・五条悟の導きにより、都立呪術専門学校へ入学した彼は、避けられない死と呪いを巡る戦いへと身を投じる。',
+                author: '芥見 下々',
+                image: 'images/jujutsu.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/121087' // めちゃコミのURL
+            },
+            'toriko': {
+                title: 'トリコ',
+                cover: 'TORIKO',
+                tag: 'Battle / Gourmet / Adventure',
+                desc: '未知の食材を求める「美食屋」トリコ。究極の献立「フルコース」を完成させるため、相棒の料理人・小松と共に、大自然の脅威に挑む！',
+                fullDesc: '世はグルメ時代。未開の味を求め、自らの「人生のフルコース」を完成させることを夢見る美食屋・トリコ。彼は、ホテルグルメの若き料理長・小松から、ガララワニを捕獲してほしいという依頼を受ける。この出会いが、未知の食材、強大な猛獣、そして謎の組織を巡る壮大な冒険の始まりだった。食えば食うほど強くなる！肉躍り、舌震える超感覚グルメバトル、開幕！',
+                author: '島袋 光年',
+                image: 'images/toriko.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/51860' // めちゃコミのURL
+            },
+            'titan': {
+                title: '進撃の巨人',
+                cover: 'TITAN',
+                tag: 'Battle / Dark Fantasy / Action',
+                desc: '巨人がすべてを支配する世界。絶望の壁に囲まれた人類が、自由を求めて巨人に抗う、衝撃のダークファンタジー！',
+                fullDesc: '巨人がすべてを支配する世界。人類は高さ50メートルの巨大な壁を築き、壁外への自由と引き換えに侵略を防いでいた。しかし、突如現れた「超大型巨人」により壁が壊され、人類は再び巨人の恐怖と対峙することになる。目の前で母を食われた少年エレンは、巨人を一匹残らず駆逐することを誓い、調査兵団へと身を投じる。予測不能の展開と、世界の真実に迫る圧倒的物語！',
+                author: '諫山 創',
+                image: 'images/shingeki.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/100411' // めちゃコミのURL
+            },
+            'conan': {
+                title: '名探偵コナン',
+                cover: 'CONAN',
+                tag: 'Mystery / Detective / Action',
+                desc: '謎の組織によって子供の姿にされた高校生探偵・工藤新一。「江戸川コナン」の名を使い、数々の難事件を解決しながら組織の行方を追う！',
+                fullDesc: '天才高校生探偵、工藤新一は、謎の組織の取引現場を口封じのために毒薬を飲まされ、体が小さくなってしまう。正体を隠すため「江戸川コナン」と名乗り、幼馴染の毛利蘭の父・小五郎が営む探偵事務所を拠点に、数々の難事件を解決していく。すべては、元の姿に戻るため、そこで黒ずくめの組織の真相を暴くために。国民的本格推理漫画、ここにあり。',
+                author: '青山 剛昌',
+                image: 'images/conan.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/89874' // めちゃコミのURL
+            },
+            'oshi-no-ko': {
+                title: '【推しの子】',
+                cover: 'OSHI NO KO',
+                tag: 'Mystery / Entertainment',
+                desc: '地方都市で働く産婦人科医・ゴロー。彼の前に、禁断の秘密を抱えた「推し」のアイドル・星野アイが現れる。運命を変える芸能界ミステリー！',
+                fullDesc: '「この芸能界において嘘は武器だ」地方都市で働く産婦人科医・ゴローの元に、活動休止中の「推し」のアイドル・星野アイが双子を妊娠して現れる。彼女の秘密を守り、無事に出産させることを誓うゴローだったが、何者かによって殺害されてしまう。次に目を覚ました時、彼はアイの息子「愛久愛海（アクアマリン）」として転生していた。華やかな芸能界の裏側に潜む闇と、母を殺した犯人を追うミステリー、開幕！',
+                author: '赤坂 アカ / 横槍 メンゴ',
+                image: 'images/oshinoko.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/145453' // めちゃコミのURL
+            },
+            'death-note': {
+                title: 'DEATH NOTE',
+                cover: 'DEATH NOTE',
+                tag: 'Mystery / Suspense / Supernatural',
+                desc: '名前を書かれた人間は死ぬ。死神のノートを手に入れた天才少年・夜神月。宿敵・Lとの壮絶な頭脳戦に挑む！',
+                fullDesc: '名前を書かれた人間は死ぬ「デスノート」。この死神の道具を偶然手に入れた秀才高校生、夜神月（ライト）は、自らの手で凶悪犯を裁き、理想の新世界を築くことを決意する。犯罪者の連続不審死。それはやがて「キラ」の仕業と噂され、世界最強の探偵「L」が捜査に乗り出す。互いの正体を暴き、「正義」の名のもとに命を懸けた驚異の心理戦が始まる！',
+                author: '大場 つぐみ / 小畑 健',
+                image: 'images/deathnote.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/15856' // めちゃコミのURL
+            },
+            'apothecary': {
+                title: '薬屋のひとりごと',
+                cover: 'APOTHECARY',
+                tag: 'Mystery / Historical',
+                desc: '後宮に売られた薬師の少女・猫猫。好奇心と知識を武器に、後宮で起こる怪事件や陰謀を次々と解き明かしていく！',
+                fullDesc: '中世の東洋を思わせる大国の後宮。人さらいに遭い、下女として売られた薬師の少女・猫猫（マオマオ）は、目立たず年季が明けるのを待っていた。しかし、帝の子たちが不審死を遂げている噂を耳にし、好奇心からその原因を突き止めてしまう。美貌の宦官・壬氏（ジンシ）にその才を見出された彼女は、毒見役として、後宮に蔓延る謎や事件を解決することになる。痛快な謎解きエンターテインメント！',
+                author: '日向夏 / ねこクラゲ / 七緒一綺',
+                image: 'images/kusuriya.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/110196' // めちゃコミのURL
+            },
+            'bungo': {
+                title: '文豪ストレイドッグス',
+                cover: 'BUNGO',
+                tag: 'Battle / Mystery / Supernatural',
+                desc: '中島敦、太宰治、芥川龍之介…。実在の文豪の名を冠する者たちが、異能力を駆使して戦うアクションバトル！',
+                fullDesc: '孤児院を追い出され、餓死寸前の中島敦は、入水自殺を試みていた太宰治を助ける。それをきっかけに、軍や警察も踏み込めない荒事を解決する「武装探偵社」の面々と関わることに。彼らは皆、実在の文豪の名を持ち、その作品にちなんだ「異能力」を操る。横浜を舞台に、異能を巡る激闘が幕を開ける！',
+                author: '朝霧 カフカ / 春河35',
+                image: 'images/bunsto.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/98399' // めちゃコミのURL
+            },
+            'kore-ga-ii': {
+                title: 'こういうのがいい',
+                cover: 'KORE GA II',
+                tag: 'Nichijo / Seinen / Romance',
+                desc: '恋人でもない、ただの友達でもない。互いの目的が一致したとき、最高の「フリースタイルな関係」が始まる。',
+                fullDesc: '恋人という枠組みに縛られたくない男・村田と、女・友香。二人が求めていたのは、束縛も義務も責任もない、等身大の付き合い。出会ったその日から意気投合した二人は、自分たちが最も心地よいと感じる「こういうのがいい」関係を築いていく。現代の多様な男女の形を描く、新時代のシチュエーション・コメディ。',
+                author: '双龍',
+                image: 'images/kouiu.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/145459' // めちゃコミのURL
+            },
+            'babysitters': {
+                title: '学園ベビーシッターズ',
+                cover: 'BABYSITTERS',
+                tag: 'Nichijo / School / Kids',
+                desc: '両親を亡くした竜一と虎太郎。学園内の「ベビーシッター部」で繰り広げられる、心温まる日常コメディ。',
+                fullDesc: '飛行機事故で両親を亡くした鹿島竜一と、幼い弟の虎太郎。同じ事故で息子夫婦を亡くした森ノ宮学園の理事長に引き取られることになったが、その条件は、学園内に設けられた保育ルームで「ベビーシッター」をすることだった！元気いっぱいの子供たちと、彼らを見守るお兄ちゃんたちの、可愛くて少し切ない、ハートフル学園ストーリー。',
+                author: '時計野 はり',
+                image: 'images/gakubaby.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/100566' // めちゃコミのURL
+            },
+            'masterful-cat': {
+                title: 'デキる猫は今日も憂鬱',
+                cover: 'MASTERFUL CAT',
+                tag: 'Nichijo / Comedy / Fantasy',
+                desc: '仕事はできるが生活能力ゼロのOL・幸来。彼女の代わりに家事全般を完璧にこなすのは、なんと「デキる猫」の諭吉だった！',
+                fullDesc: '仕事はバリバリこなすけれど、私生活はズボラでゴミ屋敷寸前の寂しい生活を送っていたOL・福澤幸来。そんな彼女が拾った一匹の仔猫・諭吉は、いつの間にやらその辺の人間よりも大きく成長し、家事全般を完璧にマスターする「デキる猫」になっていた！料理、掃除、洗濯、さらには幸来の体調管理まで。ちょっと変わった一人と一匹の、まったり癒やし系日常コメディ。',
+                author: '山田 ヒツジ',
+                image: 'images/dekineko.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/124707' // めちゃコミのURL
+            },
+            'grand-slam': {
+                title: 'グランドスラム',
+                cover: 'GRAND SLAM',
+                tag: 'Sports / Baseball / Youth',
+                desc: '孤独な「世界一の孤独打者」一心。彼が弱小高校野球部に入部したことで、甲子園を目指す熱き物語が動き出す！',
+                fullDesc: '河敷一新（かわしきいっしん）は、たった一人で黙々とバッティングセンターに通い詰め、驚異的な打撃センスを磨き上げた「孤独の打者」。そんな彼が入学したのは、かつての名門でありながら、今は見る影もない弱小野球部だった。仲間との出会いを通じて、一新は野球の楽しさと厳しさを知り、仲間と共に甲子園という夢へと突き進む。圧倒的な迫力で描かれる本格高校野球漫画。',
+                author: '河野 慶',
+                image: 'images/graund.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/89839' // めちゃコミのURL
+            },
+            'major': {
+                title: 'MAJOR',
+                cover: 'MAJOR',
+                tag: 'Sports / Baseball / Youth',
+                desc: 'プロ野球選手の父に憧れる少年・本田吾郎。数々の困難や挫折を乗り越え、メジャーリーグの頂点を目指す壮大な野球人生！',
+                fullDesc: '5歳の吾郎は、プロ野球選手の父・茂治を尊敬し、自らもプロの道を夢見ていた。しかし、突然の事故で父を亡くし、過酷な運命に翻弄されることになる。それでも野球への情熱を失わず、リトルリーグ、中学、高校、そして海を渡りメジャーリーグへ。挫折、怪我、宿命のライバルたち。本田吾郎（のちの茂野吾郎）の半生を描き切る、熱きベースボール・クロニクル！',
+                author: '満田 拓也',
+                image: 'images/major.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/102607' // めちゃコミのURL
+            },
+            'mix': {
+                title: 'MIX',
+                cover: 'MIX',
+                tag: 'Sports / Baseball / Youth',
+                desc: '『タッチ』から約30年後の明青学園を舞台に、血の繋がらない兄弟が甲子園を目指す、不朽の青春野球ストーリー。',
+                fullDesc: '舞台は『タッチ』から約30年後の明青学園。血の繋がらない兄弟、立花投馬と立花走一郎。走一郎が捕手で、投馬が投手。二人はバッテリーを組み、かつて上杉達也たちが成し遂げた「甲子園出場」という夢を再び追うことになる。あだち充が贈る、切なくも熱い新たな青春野球物語。',
+                author: 'あだち 充',
+                image: 'images/mix.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/221245' // 代表的なURL
+            },
+            'h2': {
+                title: 'H2',
+                cover: 'H2',
+                tag: 'Sports / Baseball / Youth',
+                desc: '親友でありライバルの国見比呂と橘英雄。二人の「ヒーロー」と、ひかりと春華。四人の想いが交錯する、伝説の野球漫画。',
+                fullDesc: '中学野球で活躍しながらも、医師から「ガラスの肘」と診断され野球を断念した国見比呂。野球部のない千川高校に進学するが、そこで出会った古賀春華と共に、再び白球を追うことを決意する。親友であり最大のライバルである橘英雄、そして二人の間で揺れる雨宮ひかり。あだち充が描く、野球と恋の最高傑作。',
+                author: 'あだち 充',
+                image: 'images/h2.png', // 画像がある場合はここを調整
+                url: 'https://mechacomic.jp/books/230025' // めちゃコミの正しいURL
+            },
+        };
+
+        function loadMangaDetails() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const mangaId = urlParams.get('manga');
+            const data = mangaData[mangaId];
+
+            if (data) {
+                document.getElementById('manga-title').innerText = data.title;
+                document.title = data.title + " - MangaRecs";
+
+                const coverElement = document.getElementById('manga-cover');
+                if (data.image) {
+                    coverElement.innerHTML = `<img src="${data.image}" alt="${data.title}">`;
+                } else {
+                    coverElement.innerText = data.cover;
+                }
+
+                document.getElementById('manga-tag').innerText = data.tag;
+                document.getElementById('manga-author').innerText = "著者: " + data.author;
+                document.getElementById('manga-full-desc').innerText = data.fullDesc;
+
+                const readBtn = document.getElementById('read-now-btn');
+                if (data.url) {
+                    readBtn.onclick = () => window.open(data.url, '_blank');
+                    readBtn.style.display = 'block';
+                } else {
+                    readBtn.style.display = 'none';
+                }
+            } else {
+                document.body.innerHTML = '<div class="container" style="padding:100px; text-align:center;"><h1>作品が見つかりませんでした。</h1><a href="index.html" class="back-btn">ホームに戻る</a></div>';
+            }
+        }
+
+        window.onload = loadMangaDetails;
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">【漫画紹介】 流行？そんなことより、俺の推しを見てくれ</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">ホーム</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 40px;">
+        <a href="index.html" class="back-btn">← 作品一覧へ戻る</a>
+
+        <div class="manga-detail-container">
+            <div id="manga-cover" class="detail-cover">COVER</div>
+            <div class="detail-info">
+                <span id="manga-tag" class="manga-tag">TAG</span>
+                <h2 id="manga-title">TITLE</h2>
+                <p id="manga-author" style="margin-bottom: 20px; font-weight: 700; color: var(--primary-color);">AUTHOR
+                </p>
+                <div class="detail-full-desc" id="manga-full-desc">
+                    FULL_DESCRIPTION
+                </div>
+                <button id="read-now-btn"
+                    style="margin-top: 40px; padding: 15px 30px; background: var(--primary-color); color: #fff; border: none; font-weight: 800; cursor: pointer; transition: 0.3s; width: 100%;"
+                    onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">今すぐ読む (外部サイトへ)</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 MangaRecs. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
